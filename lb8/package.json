@@ -1,0 +1,19 @@
+{
+  "name": "pwa-todolist",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "http-server www -p 3000",
+    "android:add": "cap add android",
+    "android:sync": "cap sync android",
+    "android:open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "5.7.8",
+    "@capacitor/core": "5.7.8"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "5.7.8",
+    "http-server": "14.1.1"
+  }
+}
